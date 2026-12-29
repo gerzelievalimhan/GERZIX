@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Контакты</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">GER<span>ZIX</span></a>
+            <nav class="nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link" href="catalog.html">Каталог</a>
+                <a class="nav__link" href="about.html">О нас</a>
+                <a class="nav__link" href="contacts.html" aria-current="page">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section container" id="contacts">
+            <div class="page-heading"><h1>Контакты</h1></div>
+            <p class="section__intro">Заполни форму, чтобы оформить учебную заявку.</p>
+            <div class="contact-layout">
+                <article class="contact-card">
+                    <h2>Информация</h2>
+                    <p><strong>GERZIX</strong> — демонстрационный интернет-магазин.</p>
+                    <p>В этом проекте нет реальной продажи товаров или обработки платежей.</p>
+                    <a class="button button--outline" href="catalog.html">Вернуться в каталог</a>
+                </article>
+                <form class="form" id="form">
+                    <h2>Оставить заявку</h2>
+                    <div class="form__field">
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" placeholder="Ваше имя" autocomplete="given-name" required>
+                    </div>
+                    <div class="form__field">
+                        <label for="email">Электронная почта</label>
+                        <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+                    </div>
+                    <div class="form__field">
+                        <label for="product">Товар</label>
+                        <select id="product" name="product">
+                            <option value="">Не выбран</option>
+                            <option value="GERZIX Pulse">GERZIX Pulse</option>
+                            <option value="GERZIX Strike">GERZIX Strike</option>
+                            <option value="GERZIX Core">GERZIX Core</option>
+                            <option value="Другой вопрос">Другой вопрос</option>
+                        </select>
+                    </div>
+                    <div class="form__field">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Ваш вопрос или комментарий" required></textarea>
+                    </div>
+                    <button class="button" type="submit" id="submit" disabled>Отправить</button>
+                    <p class="form__note">Это демонстрационная форма. Данные не отправляются на сервер.</p>
+                    <p class="form__status" id="status" role="status"></p>
+                    <noscript><p>Для демонстрации отправки включите JavaScript.</p></noscript>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="contacts.html">Обратная связь</a>
+        </div>
+    </footer>
+    <a class="to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+</body>
+</html>

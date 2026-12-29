@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERZIX — Каталог</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body id="top">
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">GER<span>ZIX</span></a>
+            <nav class="nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link" href="catalog.html" aria-current="page">Каталог</a>
+                <a class="nav__link" href="about.html">О нас</a>
+                <a class="nav__link" href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="page-heading" id="catalog">
+                <h1>Каталог товаров</h1>
+                <p class="section__intro">Подбери подходящую игровую периферию.</p>
+                <a class="button button--outline" href="#comparison">Сравнить характеристики</a>
+            </div>
+            <section class="section" aria-label="Товары">
+                <div class="grid">
+                <article class="product-card">
+                    <div class="product-card__img" role="img" aria-label="GERZIX Pulse"><span class="device device--headphones" aria-hidden="true"></span></div>
+                    <span class="product-card__tag">Популярное</span>
+                    <h3 class="product-card__title">GERZIX Pulse</h3>
+                    <p class="product-card__description">Игровые наушники с микрофоном и мягкими амбушюрами.</p>
+                    <p class="product-card__price">4 990 ₽</p>
+                    <a class="button" href="contacts.html?product=GERZIX%20Pulse#form">Оставить заявку</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__img" role="img" aria-label="GERZIX Strike"><span class="device device--mouse" aria-hidden="true"></span></div>
+                    
+                    <h3 class="product-card__title">GERZIX Strike</h3>
+                    <p class="product-card__description">Проводная мышь с регулируемой чувствительностью до 8000 DPI.</p>
+                    <p class="product-card__price">2 490 ₽</p>
+                    <a class="button" href="contacts.html?product=GERZIX%20Strike#form">Оставить заявку</a>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__img" role="img" aria-label="GERZIX Core"><span class="device device--keyboard" aria-hidden="true"></span></div>
+                    
+                    <h3 class="product-card__title">GERZIX Core</h3>
+                    <p class="product-card__description">Механическая клавиатура с красной подсветкой и 87 клавишами.</p>
+                    <p class="product-card__price">5 990 ₽</p>
+                    <a class="button" href="contacts.html?product=GERZIX%20Core#form">Оставить заявку</a>
+                </article>
+                </div>
+            </section>
+            <section class="section" id="comparison">
+                <h2 class="section__title">Сравнение характеристик</h2>
+                <div class="table-wrap">
+                    <table class="compare-table">
+                        <caption>Характеристики и стоимость товаров</caption>
+                        <thead><tr><th scope="col">Характеристика</th><th scope="col">Pulse</th><th scope="col">Strike</th><th scope="col">Core</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Тип</th><td>Наушники</td><td>Мышь</td><td>Клавиатура</td></tr>
+                            <tr><th scope="row">Подключение</th><td>USB</td><td>USB</td><td>USB</td></tr>
+                            <tr><th scope="row">Особенность</th><td>Микрофон</td><td>8000 DPI</td><td>87 клавиш</td></tr>
+                            <tr><th scope="row">Цена</th><td>4 990 ₽</td><td>2 490 ₽</td><td>5 990 ₽</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="contacts.html">Обратная связь</a>
+        </div>
+    </footer>
+    <a class="to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+</body>
+</html>
